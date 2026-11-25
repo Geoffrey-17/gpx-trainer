@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr" data-palette="graphite" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>GPX Trainer — Cyclisme indoor</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="styles.css?v=12">
+</head>
+<body>
+  <div id="app">
+    <div id="loading">
+      <div class="ld-mark"></div>
+      <div class="ld-text">Chargement de GPX Trainer…</div>
+    </div>
+    <div id="error" hidden></div>
+    <div id="content" hidden></div>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root"></div>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="sections/core.js"></script>
+  <script src="sections/wifi.js"></script>
+  <script src="sections/geo.js"></script>
+  <script src="sections/fec.js"></script>
+  <script src="sections/files.js"></script>
+  <script src="sections/fit.js"></script>
+  <script src="sections/workout.js"></script>
+  <script src="sections/home.js"></script>
+  <script src="sections/ride.js"></script>
+  <script src="sections/routedetail.js"></script>
+  <script src="sections/training.js"></script>
+  <script src="sections/library.js"></script>
+  <script src="sections/main.js"></script>
+  <script src="section-runner.js"></script>
+</body>
+</html>

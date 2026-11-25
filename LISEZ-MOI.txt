@@ -1,0 +1,74 @@
+GPX TRAINER — CYCLISME INDOOR (appli de bureau)
+==============================================
+
+DOUBLE-CLIC : GPX-Trainer.cmd
+
+  Au premier lancement, le programme telecharge Node.js tout seul
+  (environ 30 Mo, une seule fois). Ensuite il demarre instantanement.
+  Votre navigateur s'ouvre sur l'application. Laissez la fenetre noire
+  ouverte pendant la seance ; fermez-la pour tout arreter.
+
+  Si le telechargement automatique echoue : installez Node.js LTS
+  depuis https://nodejs.org/fr puis relancez GPX-Trainer.cmd.
+
+CE QUE FAIT CETTE VERSION
+-------------------------
+  · Traces GPX sur fond de carte, position virtuelle et pente reelle.
+  · Seances par blocs en %FTP, import ZWO / ERG.
+  · Home trainer en Wi-Fi (DirCon : KICKR Direct Connect, pont
+    BikeControl, passerelles compatibles Zwift) — detection
+    automatique sur le reseau, ou adresse IP + port 36866.
+  · Home trainer en Bluetooth (FTMS, FE-C en secours) via le
+    navigateur (Chrome ou Edge).
+  · Ceinture cardio Bluetooth, et FC remontee aussi par le home
+    trainer en Wi-Fi.
+  · Ergometre : puissance cible en watts, ou simulation de pente.
+  · Historique, statistiques, export .FIT (Zwift, Garmin, Strava).
+  · Vos donnees restent sur cet ordinateur, dans le dossier Profil\.
+
+LES QUATRE DOSSIERS
+-------------------
+  Profil\    VOS DONNEES : profil, traces, seances, historique (db.json)
+  GPX\       deposez vos traces .gpx : elles sont importees au demarrage
+  Training\  deposez vos seances .zwo ou .erg : importees au demarrage
+  Exports\   chaque sortie enregistree y depose son fichier .fit
+
+MISES A JOUR
+------------
+  Pour installer une nouvelle version, remplacez le programme mais
+  GARDEZ Profil\, GPX\, Training\ et Exports\ : vos donnees et vos
+  fichiers sont repris tels quels. Si vous utilisiez une version
+  anterieure, l'ancien dossier data\ est repris automatiquement au
+  premier lancement (copie, l'original reste en place).
+
+  Un bouton "Ouvrir" sur les pages Traces et Seances ouvre le dossier
+  correspondant dans l'explorateur ; la fleche circulaire relit le
+  dossier sans redemarrer l'application.
+
+PROFIL DU CYCLISTE (page Reglages)
+----------------------------------
+  Prenom, age, poids, FTP et FC max. Le FTP calcule les blocs de
+  seance en watts, le poids donne les watts par kilo (W/kg), et
+  l'age propose une FC max estimee, avec les zones cardio en bpm.
+
+CONSEILS
+--------
+  · Wi-Fi et Bluetooth peuvent servir en meme temps (home trainer en
+    Wi-Fi + ceinture en Bluetooth, par exemple).
+  · Le Wi-Fi demande que le home trainer et l'ordinateur soient sur le
+    meme reseau Wi-Fi. Sur Windows, autorisez l'acces reseau prive si
+    une fenetre de pare-feu apparait.
+  · Chrome ou Edge sont recommandes pour le Bluetooth (Firefox ne le
+    gere pas).
+  · Sauvegarde : copiez le dossier Profil\ (ou utilisez le bouton
+    « Exporter une sauvegarde » de la page Reglages).
+
+FICHIERS
+--------
+  GPX-Trainer.cmd   lancement Windows
+  GPX-Trainer.sh    lancement macOS / Linux
+  server.js         serveur local (port 4173)
+  app/              l'application (interface)
+  lib/              DirCon (Wi-Fi), mDNS, Bluetooth, stockage
+  Profil/           vos donnees (db.json) — a conserver et sauvegarder
+  test/             autotests du protocole Wi-Fi (node test/dircon.test.js)

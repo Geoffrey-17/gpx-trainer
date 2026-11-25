@@ -1,0 +1,4 @@
+Placez ici vos fichiers GPX.
+
+Ils sont importes automatiquement au demarrage de GPX Trainer.
+Sous-dossiers non pris en compte : deposez les fichiers directement ici.

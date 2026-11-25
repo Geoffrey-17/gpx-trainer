@@ -1,0 +1,18 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Protocole Wi-Fi (DirCon)
+        run: node test/dircon.test.js
+      - name: Stockage du profil
+        run: node test/profile.test.js

@@ -1,0 +1,9 @@
+# Données personnelles — jamais versionnées
+Profil/db.json
+data/
+Exports/*.fit
+
+node_modules/
+*.log
+*.tmp
+.DS_Store

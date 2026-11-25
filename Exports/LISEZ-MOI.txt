@@ -1,0 +1,6 @@
+DOSSIER EXPORTS
+===============
+
+Chaque sortie enregistrée dépose ici son fichier .fit (Zwift, Garmin,
+Strava, intervals.icu…). Ce dossier n'est pas versionné : vos exports
+restent privés.

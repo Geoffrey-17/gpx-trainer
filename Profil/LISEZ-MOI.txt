@@ -1,0 +1,22 @@
+DOSSIER PROFIL — VOS DONNÉES
+============================
+
+Ce dossier contient db.json : votre profil (prénom, âge, poids, FTP,
+FC max) mais aussi vos traces GPX, vos séances et tout votre historique
+de sorties.
+
+  · Une mise à jour de GPX Trainer remplace le programme (app/,
+    server.js, lib/), JAMAIS ce dossier. Vos données restent ici.
+  · Sauvegarde : copiez tout le dossier Profil sur une clé USB, un
+    disque externe ou dans votre cloud. Le bouton « Exporter une
+    sauvegarde » de la page Réglages produit aussi un fichier .json
+    daté (profil-gpx-trainer-AAAA-MM-JJ.json).
+  · Restauration : remplacez Profil/db.json par votre copie, puis
+    relancez l'application.
+  · Ne supprimez pas ce dossier : l'application recréerait un profil
+    vide et vous perdriez l'historique.
+
+Provenance : si vous utilisiez une version antérieure, les données de
+l'ancien dossier data/ ont été reprises automatiquement au premier
+lancement. L'ancien fichier est conservé tel quel : vous pouvez
+l'archiver ou le supprimer une fois la reprise vérifiée.
