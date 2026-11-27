@@ -63,8 +63,6 @@ Section "Application (obligatoire)" SecCore
   File /r "app"
   File /r "lib"
   File /r "test"
-  File "runtime\LICENSE.txt"
-  File "runtime\LISEZ-MOI.txt"
   File /r "runtime"
 
   ; Dossiers de travail : jamais écrasés lors d'une mise à jour
