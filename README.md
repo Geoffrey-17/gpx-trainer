@@ -56,11 +56,26 @@ Application de bureau **hors ligne** pour s'entraîner sur home trainer avec ses
 
 ## Démarrage rapide
 
-### Windows
+### Windows — installateur (recommandé)
+1. Lancez **`GPX-Trainer-Setup-0.90.0.exe`**.
+2. Suivez l'assistant (français) : raccourci sur le Bureau si vous le souhaitez, menu Démarrer, lancement immédiat.
+3. C'est tout : l'application s'ouvre dans le navigateur. Aucun droit administrateur n'est demandé, rien n'est installé dans `C:\Program Files`.
+
+L'installateur contient le moteur Node.js : **aucun téléchargement** au premier lancement.
+
+> **Avertissement Windows** — l'installateur n'est pas encore signé numériquement. Windows peut afficher « Windows a protégé votre PC » : cliquez sur **Informations complémentaires**, puis **Exécuter quand même**. L'application reste entièrement locale.
+
+Installation silencieuse (déploiement) : `GPX-Trainer-Setup-0.90.0.exe /S`.
+
+Désinstallation : *Paramètres → Applications → GPX Trainer → Désinstaller*. Vos données (`Profil/`, `GPX/`, `Training/`, `Exports/`) sont conservées par défaut ; l'assistant propose de les supprimer.
+
+### Windows — version portable (archive)
 1. Décompressez l'archive où vous voulez.
 2. Double-cliquez **`GPX-Trainer.cmd`**.
    Au premier lancement, Node.js est téléchargé automatiquement (~30 Mo). Si le téléchargement échoue, installez [Node.js LTS](https://nodejs.org/fr) puis relancez.
 3. Le navigateur s'ouvre sur l'application. Laissez la fenêtre noire ouverte pendant la séance.
+
+La version portable écrit ses données à côté de l'application (`Profil/`), pratique pour une clé USB.
 
 ### macOS / Linux
 ```bash

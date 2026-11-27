@@ -4,6 +4,10 @@
 
 Première version publique.
 
+### Installation
+- **Installateur Windows** `GPX-Trainer-Setup-0.90.0.exe` : installation par utilisateur (aucun droit administrateur), raccourci Bureau optionnel, menu Démarrer, désinstallation propre qui conserve les données par défaut. Node.js 20.18.1 embarqué (~19 Mo), aucun téléchargement au premier lancement.
+- Version portable conservée : archive à décompresser, données dans `Profil/` à côté de l'application.
+
 ### Rouler sur une trace
 - Import GPX (glisser-déposer, dossier `GPX/`, trace de démonstration).
 - Carte + profil altimétrique, pente réelle, vitesse simulée à partir de la puissance.
